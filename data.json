@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_2fec8a2f311d",
+      "date": "2026-11-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] LongWM-Bench: Benchmarking Persistent and Navigable Worlds o",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.36088"
+    },
+    {
+      "id": "n_b34bbe7fbbc8",
+      "date": "2026-11-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] BaseRSI: Recursive Self-Improvement of a Base Vision-Languag",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.24578"
+    },
+    {
+      "id": "n_c91d63c61fe7",
+      "date": "2026-11-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] EponaX: Recipes for Training and Deploying World-Action Mode",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.35081"
+    },
     {
       "id": "n_d644b429e078",
       "date": "2026-11-28",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.26590"
-    },
-    {
-      "id": "n_5bef85571ccf",
-      "date": "2026-11-21",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] WeVisForensics: Self-Evolving Agent for Omni AI-Generated Vi",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.21373"
-    },
-    {
-      "id": "n_258e9ac4ab1e",
-      "date": "2026-11-20",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Coda-DaVinci: Reimagining Video Generation with Code2Video",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.26595"
-    },
-    {
-      "id": "n_c8b6d6ad553e",
-      "date": "2026-11-20",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.26409"
     }
   ],
   "ticker": [
+    "[论文] LongWM-Bench: Benchmarking Per...",
+    "[论文] BaseRSI: Recursive Self-Improv...",
+    "[论文] EponaX: Recipes for Training a...",
     "[论文] Solve Vision with Code: Coding...",
     "[论文] What a Forecasting Leaderboard...",
     "[论文] OS-Omni: Benchmarking Generali...",
     "[论文] Stable Gated DeltaNet-2: Under...",
     "[论文] Mixture-of-Loops Transformer",
     "[论文] VibeVideoAgent: Closing the Pe...",
-    "[论文] Real2SimLab: A Unified Platfor...",
-    "[论文] ACAP: Asynchronous Coding Agen...",
-    "[论文] Antom 3-in-1 Transformer: A Pa...",
-    "[论文] Rewirable Circuits in Transfor..."
+    "[论文] Real2SimLab: A Unified Platfor..."
   ],
   "learning": {
     "phases": [
