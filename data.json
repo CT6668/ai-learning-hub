@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-03",
+    "last_updated": "2026-12-04",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_0ec0bf167b14",
+      "date": "2026-12-04",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic U",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04347"
+    },
+    {
+      "id": "n_84e41d8b3d11",
+      "date": "2026-12-04",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] DR Tulu 2: Scaling Simulated Environments for Deep Research ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.02821"
+    },
+    {
+      "id": "n_ebac9d759523",
+      "date": "2026-12-04",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2611.41659"
+    },
     {
       "id": "n_2fec8a2f311d",
       "date": "2026-11-30",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.24636"
-    },
-    {
-      "id": "n_16cd26ae1ee0",
-      "date": "2026-11-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Non-penetrating World Models",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.27963"
-    },
-    {
-      "id": "n_299cb052cd59",
-      "date": "2026-11-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] cmHC: Balancing Stream Mixing in Hyper-Connections via Geome",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.27193"
-    },
-    {
-      "id": "n_a8fef4918754",
-      "date": "2026-11-21",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Probing the \"Conscious\" Mind: Selective Access and Global Wo",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.26590"
     }
   ],
   "ticker": [
+    "[论文] TTT-Drive: Test-Time Scene Mem...",
+    "[论文] DR Tulu 2: Scaling Simulated E...",
+    "[论文] Time to Ground: Can GUI Ground...",
     "[论文] LongWM-Bench: Benchmarking Per...",
     "[论文] BaseRSI: Recursive Self-Improv...",
     "[论文] EponaX: Recipes for Training a...",
     "[论文] Solve Vision with Code: Coding...",
     "[论文] What a Forecasting Leaderboard...",
     "[论文] OS-Omni: Benchmarking Generali...",
-    "[论文] Stable Gated DeltaNet-2: Under...",
-    "[论文] Mixture-of-Loops Transformer",
-    "[论文] VibeVideoAgent: Closing the Pe...",
-    "[论文] Real2SimLab: A Unified Platfor..."
+    "[论文] Stable Gated DeltaNet-2: Under..."
   ],
   "learning": {
     "phases": [
