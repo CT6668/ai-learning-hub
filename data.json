@@ -1,9 +1,29 @@
 {
   "meta": {
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-05",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_ceb367e26dc2",
+      "date": "2026-12-05",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Recurloop Transformer: Superposition Across Depth and Tokens",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.03907"
+    },
+    {
+      "id": "n_cd1a9b5cadcb",
+      "date": "2026-12-05",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] PuzzleMixEscape: Let Multimodal Large Language Models Explor",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.00725"
+    },
     {
       "id": "n_0ec0bf167b14",
       "date": "2026-12-04",
@@ -183,29 +203,11 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.31201"
-    },
-    {
-      "id": "n_4466e1b36ff3",
-      "date": "2026-11-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Ho",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.29897"
-    },
-    {
-      "id": "n_9c0443ad244a",
-      "date": "2026-11-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Clover-35B-A3B-Preview Technical Report",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.24636"
     }
   ],
   "ticker": [
+    "[论文] Recurloop Transformer: Superpo...",
+    "[论文] PuzzleMixEscape: Let Multimoda...",
     "[论文] TTT-Drive: Test-Time Scene Mem...",
     "[论文] DR Tulu 2: Scaling Simulated E...",
     "[论文] Time to Ground: Can GUI Ground...",
@@ -213,9 +215,7 @@
     "[论文] BaseRSI: Recursive Self-Improv...",
     "[论文] EponaX: Recipes for Training a...",
     "[论文] Solve Vision with Code: Coding...",
-    "[论文] What a Forecasting Leaderboard...",
-    "[论文] OS-Omni: Benchmarking Generali...",
-    "[论文] Stable Gated DeltaNet-2: Under..."
+    "[论文] What a Forecasting Leaderboard..."
   ],
   "learning": {
     "phases": [
