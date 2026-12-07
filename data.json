@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_07a3382112f7",
+      "date": "2026-12-07",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] CodeV: Taming Video Generation via Agentic Coding",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07890"
+    },
+    {
+      "id": "n_8d50384337c5",
+      "date": "2026-12-07",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] MiniMax Sparse Attention 2: Hardware-Efficient Long-Context ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.07395"
+    },
+    {
+      "id": "n_05a4a9bd2899",
+      "date": "2026-12-07",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ORGWorld: Benchmarking AI Agents as Collaborative Coworkers ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.04464"
+    },
     {
       "id": "n_ceb367e26dc2",
       "date": "2026-12-05",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.25403"
-    },
-    {
-      "id": "n_5ba35c6d1359",
-      "date": "2026-11-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Rewirable Circuits in Transformers with Loom Attention",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.30634"
-    },
-    {
-      "id": "n_de5cd55ddb8f",
-      "date": "2026-11-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] WeMM-Ecom: Advancing Multimodal Content Understanding for We",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.30662"
-    },
-    {
-      "id": "n_c658a5cf0a9c",
-      "date": "2026-11-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Embo-Harness: Towards Understanding Frontier-Model-as-Policy",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.31201"
     }
   ],
   "ticker": [
+    "[论文] CodeV: Taming Video Generation...",
+    "[论文] MiniMax Sparse Attention 2: Ha...",
+    "[论文] ORGWorld: Benchmarking AI Agen...",
     "[论文] Recurloop Transformer: Superpo...",
     "[论文] PuzzleMixEscape: Let Multimoda...",
     "[论文] TTT-Drive: Test-Time Scene Mem...",
     "[论文] DR Tulu 2: Scaling Simulated E...",
     "[论文] Time to Ground: Can GUI Ground...",
     "[论文] LongWM-Bench: Benchmarking Per...",
-    "[论文] BaseRSI: Recursive Self-Improv...",
-    "[论文] EponaX: Recipes for Training a...",
-    "[论文] Solve Vision with Code: Coding...",
-    "[论文] What a Forecasting Leaderboard..."
+    "[论文] BaseRSI: Recursive Self-Improv..."
   ],
   "learning": {
     "phases": [
