@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-08",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_8eb4ed54398b",
+      "date": "2026-12-08",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Seoul Drive Model: Turning Real-World Streets into Programma",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11222"
+    },
+    {
+      "id": "n_fb0c626a2cd1",
+      "date": "2026-12-08",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Levels of Embodied Intelligence: A Vision and Roadmap toward",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05701"
+    },
+    {
+      "id": "n_e1e05efdec57",
+      "date": "2026-12-08",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gam",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.05429"
+    },
     {
       "id": "n_07a3382112f7",
       "date": "2026-12-07",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.34237"
-    },
-    {
-      "id": "n_b462836295a4",
-      "date": "2026-11-26",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Real2SimLab: A Unified Platform for Real-to-Simulation Trans",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34849"
-    },
-    {
-      "id": "n_d576b23bc62b",
-      "date": "2026-11-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ACAP: Asynchronous Coding Agents for Efficient Robot Control",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.31205"
-    },
-    {
-      "id": "n_b723036ad148",
-      "date": "2026-11-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Antom 3-in-1 Transformer: A Payment Foundation Model",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.25403"
     }
   ],
   "ticker": [
+    "[论文] Seoul Drive Model: Turning Rea...",
+    "[论文] Levels of Embodied Intelligenc...",
+    "[论文] Vidu S3: Real-Time Interaction...",
     "[论文] CodeV: Taming Video Generation...",
     "[论文] MiniMax Sparse Attention 2: Ha...",
     "[论文] ORGWorld: Benchmarking AI Agen...",
     "[论文] Recurloop Transformer: Superpo...",
     "[论文] PuzzleMixEscape: Let Multimoda...",
     "[论文] TTT-Drive: Test-Time Scene Mem...",
-    "[论文] DR Tulu 2: Scaling Simulated E...",
-    "[论文] Time to Ground: Can GUI Ground...",
-    "[论文] LongWM-Bench: Benchmarking Per...",
-    "[论文] BaseRSI: Recursive Self-Improv..."
+    "[论文] DR Tulu 2: Scaling Simulated E..."
   ],
   "learning": {
     "phases": [
