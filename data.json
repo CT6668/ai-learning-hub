@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_89455cab97ac",
+      "date": "2026-12-09",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Armil: Verifiable Recursive Self-Improvement of AI Infrastru",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11567"
+    },
+    {
+      "id": "n_1bad4a1ff705",
+      "date": "2026-12-09",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.09708"
+    },
+    {
+      "id": "n_2ad5f1a06cae",
+      "date": "2026-12-09",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.09310"
+    },
     {
       "id": "n_8eb4ed54398b",
       "date": "2026-12-08",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.34232"
-    },
-    {
-      "id": "n_0a48f1475f05",
-      "date": "2026-11-27",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Stable Gated DeltaNet-2: Understanding and Mitigating Recurr",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34051"
-    },
-    {
-      "id": "n_b90384a9a405",
-      "date": "2026-11-26",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Mixture-of-Loops Transformer",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34923"
-    },
-    {
-      "id": "n_bd33f53acb6e",
-      "date": "2026-11-26",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] VibeVideoAgent: Closing the Perceptual Loop for Code-Driven ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34237"
     }
   ],
   "ticker": [
+    "[论文] Armil: Verifiable Recursive Se...",
+    "[论文] ZGCM-1.5-27B: A Fully Open Stu...",
+    "[论文] ECOS: Exploration-Calibrated O...",
     "[论文] Seoul Drive Model: Turning Rea...",
     "[论文] Levels of Embodied Intelligenc...",
     "[论文] Vidu S3: Real-Time Interaction...",
     "[论文] CodeV: Taming Video Generation...",
     "[论文] MiniMax Sparse Attention 2: Ha...",
     "[论文] ORGWorld: Benchmarking AI Agen...",
-    "[论文] Recurloop Transformer: Superpo...",
-    "[论文] PuzzleMixEscape: Let Multimoda...",
-    "[论文] TTT-Drive: Test-Time Scene Mem...",
-    "[论文] DR Tulu 2: Scaling Simulated E..."
+    "[论文] Recurloop Transformer: Superpo..."
   ],
   "learning": {
     "phases": [
