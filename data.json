@@ -5,6 +5,36 @@
   },
   "news": [
     {
+      "id": "n_96eda2eafb93",
+      "date": "2026-12-16",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Du",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11004"
+    },
+    {
+      "id": "n_c10c0225aa0a",
+      "date": "2026-12-16",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Just-in-Time Worlds: An Agentic World Model That Grows Where",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22951"
+    },
+    {
+      "id": "n_22e14c0bb127",
+      "date": "2026-12-16",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] 360°-JEPA: Latent Prediction Is All You Need",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.22573"
+    },
+    {
       "id": "n_89455cab97ac",
       "date": "2026-12-09",
       "tag": "research",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.35081"
-    },
-    {
-      "id": "n_d644b429e078",
-      "date": "2026-11-28",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Solve Vision with Code: Coding Agents Are Stronger Visual Re",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34813"
-    },
-    {
-      "id": "n_8d91774447c5",
-      "date": "2026-11-27",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] What a Forecasting Leaderboard Can Establish: Resolution Rep",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.31619"
-    },
-    {
-      "id": "n_fee6228fad8a",
-      "date": "2026-11-27",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] OS-Omni: Benchmarking Generalist Computer-Using Agents on Lo",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.34232"
     }
   ],
   "ticker": [
+    "[论文] AV-DuplexBench: Benchmarking I...",
+    "[论文] Just-in-Time Worlds: An Agenti...",
+    "[论文] 360°-JEPA: Latent Prediction I...",
     "[论文] Armil: Verifiable Recursive Se...",
     "[论文] ZGCM-1.5-27B: A Fully Open Stu...",
     "[论文] ECOS: Exploration-Calibrated O...",
     "[论文] Seoul Drive Model: Turning Rea...",
     "[论文] Levels of Embodied Intelligenc...",
     "[论文] Vidu S3: Real-Time Interaction...",
-    "[论文] CodeV: Taming Video Generation...",
-    "[论文] MiniMax Sparse Attention 2: Ha...",
-    "[论文] ORGWorld: Benchmarking AI Agen...",
-    "[论文] Recurloop Transformer: Superpo..."
+    "[论文] CodeV: Taming Video Generation..."
   ],
   "learning": {
     "phases": [
