@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_25fab8eafb7f",
+      "date": "2026-12-17",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Pull-Push Vector Quantization: Learning Every Code without A",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.21769"
+    },
+    {
+      "id": "n_d23207eeab87",
+      "date": "2026-12-17",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Beyond Trial and Error: A Paradigm Shift toward Reliable Omn",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.25958"
+    },
+    {
+      "id": "n_0663d4e388dd",
+      "date": "2026-12-17",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] What Matters Right Now? Unpacking Attention Misalignment in ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.11568"
+    },
     {
       "id": "n_96eda2eafb93",
       "date": "2026-12-16",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2611.41659"
-    },
-    {
-      "id": "n_2fec8a2f311d",
-      "date": "2026-11-30",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] LongWM-Bench: Benchmarking Persistent and Navigable Worlds o",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.36088"
-    },
-    {
-      "id": "n_b34bbe7fbbc8",
-      "date": "2026-11-30",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] BaseRSI: Recursive Self-Improvement of a Base Vision-Languag",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.24578"
-    },
-    {
-      "id": "n_c91d63c61fe7",
-      "date": "2026-11-30",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] EponaX: Recipes for Training and Deploying World-Action Mode",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.35081"
     }
   ],
   "ticker": [
+    "[论文] Pull-Push Vector Quantization:...",
+    "[论文] Beyond Trial and Error: A Para...",
+    "[论文] What Matters Right Now? Unpack...",
     "[论文] AV-DuplexBench: Benchmarking I...",
     "[论文] Just-in-Time Worlds: An Agenti...",
     "[论文] 360°-JEPA: Latent Prediction I...",
     "[论文] Armil: Verifiable Recursive Se...",
     "[论文] ZGCM-1.5-27B: A Fully Open Stu...",
     "[论文] ECOS: Exploration-Calibrated O...",
-    "[论文] Seoul Drive Model: Turning Rea...",
-    "[论文] Levels of Embodied Intelligenc...",
-    "[论文] Vidu S3: Real-Time Interaction...",
-    "[论文] CodeV: Taming Video Generation..."
+    "[论文] Seoul Drive Model: Turning Rea..."
   ],
   "learning": {
     "phases": [
