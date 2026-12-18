@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_0fb45b6cb077",
+      "date": "2026-12-18",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29072"
+    },
+    {
+      "id": "n_908efd5c0330",
+      "date": "2026-12-18",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.27404"
+    },
+    {
+      "id": "n_1a62794281e7",
+      "date": "2026-12-18",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] WorldAtlas: A Unified Large-Scale Benchmark for World Genera",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29238"
+    },
     {
       "id": "n_25fab8eafb7f",
       "date": "2026-12-17",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.00725"
-    },
-    {
-      "id": "n_0ec0bf167b14",
-      "date": "2026-12-04",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic U",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.04347"
-    },
-    {
-      "id": "n_84e41d8b3d11",
-      "date": "2026-12-04",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] DR Tulu 2: Scaling Simulated Environments for Deep Research ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.02821"
-    },
-    {
-      "id": "n_ebac9d759523",
-      "date": "2026-12-04",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Time to Ground: Can GUI Grounding Match Human Efficiency?",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2611.41659"
     }
   ],
   "ticker": [
+    "[论文] PEAR-Go: Learning to Use Robot...",
+    "[论文] COOK-E: Beyond Solo Tasks, Tow...",
+    "[论文] WorldAtlas: A Unified Large-Sc...",
     "[论文] Pull-Push Vector Quantization:...",
     "[论文] Beyond Trial and Error: A Para...",
     "[论文] What Matters Right Now? Unpack...",
     "[论文] AV-DuplexBench: Benchmarking I...",
     "[论文] Just-in-Time Worlds: An Agenti...",
     "[论文] 360°-JEPA: Latent Prediction I...",
-    "[论文] Armil: Verifiable Recursive Se...",
-    "[论文] ZGCM-1.5-27B: A Fully Open Stu...",
-    "[论文] ECOS: Exploration-Calibrated O...",
-    "[论文] Seoul Drive Model: Turning Rea..."
+    "[论文] Armil: Verifiable Recursive Se..."
   ],
   "learning": {
     "phases": [
