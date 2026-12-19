@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_3290b30ddd3f",
+      "date": "2026-12-19",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ESPA: An Efficient and Secure Personal Assistant Powered by ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29160"
+    },
+    {
+      "id": "n_862c8147c19b",
+      "date": "2026-12-19",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+      "id": "n_37d1c012f3f8",
+      "date": "2026-12-19",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] AASIST4: A Large-Scale Study of Speech Deepfake Detection ac",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.23279"
+    },
     {
       "id": "n_0fb45b6cb077",
       "date": "2026-12-18",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.07395"
-    },
-    {
-      "id": "n_05a4a9bd2899",
-      "date": "2026-12-07",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ORGWorld: Benchmarking AI Agents as Collaborative Coworkers ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.04464"
-    },
-    {
-      "id": "n_ceb367e26dc2",
-      "date": "2026-12-05",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Recurloop Transformer: Superposition Across Depth and Tokens",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.03907"
-    },
-    {
-      "id": "n_cd1a9b5cadcb",
-      "date": "2026-12-05",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] PuzzleMixEscape: Let Multimodal Large Language Models Explor",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.00725"
     }
   ],
   "ticker": [
+    "[论文] ESPA: An Efficient and Secure ...",
+    "[论文] ARC-AGI-3D: Benchmarking Task ...",
+    "[论文] AASIST4: A Large-Scale Study o...",
     "[论文] PEAR-Go: Learning to Use Robot...",
     "[论文] COOK-E: Beyond Solo Tasks, Tow...",
     "[论文] WorldAtlas: A Unified Large-Sc...",
     "[论文] Pull-Push Vector Quantization:...",
     "[论文] Beyond Trial and Error: A Para...",
     "[论文] What Matters Right Now? Unpack...",
-    "[论文] AV-DuplexBench: Benchmarking I...",
-    "[论文] Just-in-Time Worlds: An Agenti...",
-    "[论文] 360°-JEPA: Latent Prediction I...",
-    "[论文] Armil: Verifiable Recursive Se..."
+    "[论文] AV-DuplexBench: Benchmarking I..."
   ],
   "learning": {
     "phases": [
