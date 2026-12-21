@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_fba8d17f3a6d",
+      "date": "2026-12-21",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] PrimePCB: Can Autonomous Agents Achieve Physical Design Clos",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31262"
+    },
+    {
+      "id": "n_857399ba2de8",
+      "date": "2026-12-21",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Recursive Task Evolution: Learner-Guided Task Construction f",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.10994"
+    },
+    {
+      "id": "n_5185758aba7b",
+      "date": "2026-12-21",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31363"
+    },
     {
       "id": "n_3290b30ddd3f",
       "date": "2026-12-19",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.05701"
-    },
-    {
-      "id": "n_e1e05efdec57",
-      "date": "2026-12-08",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gam",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.05429"
-    },
-    {
-      "id": "n_07a3382112f7",
-      "date": "2026-12-07",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] CodeV: Taming Video Generation via Agentic Coding",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.07890"
-    },
-    {
-      "id": "n_8d50384337c5",
-      "date": "2026-12-07",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] MiniMax Sparse Attention 2: Hardware-Efficient Long-Context ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.07395"
     }
   ],
   "ticker": [
+    "[论文] PrimePCB: Can Autonomous Agent...",
+    "[论文] Recursive Task Evolution: Lear...",
+    "[论文] Delta3R: Delta Memory for Stre...",
     "[论文] ESPA: An Efficient and Secure ...",
     "[论文] ARC-AGI-3D: Benchmarking Task ...",
     "[论文] AASIST4: A Large-Scale Study o...",
     "[论文] PEAR-Go: Learning to Use Robot...",
     "[论文] COOK-E: Beyond Solo Tasks, Tow...",
     "[论文] WorldAtlas: A Unified Large-Sc...",
-    "[论文] Pull-Push Vector Quantization:...",
-    "[论文] Beyond Trial and Error: A Para...",
-    "[论文] What Matters Right Now? Unpack...",
-    "[论文] AV-DuplexBench: Benchmarking I..."
+    "[论文] Pull-Push Vector Quantization:..."
   ],
   "learning": {
     "phases": [
