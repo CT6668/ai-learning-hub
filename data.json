@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_20c566bc6ca5",
+      "date": "2026-12-22",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] SwiftWAM: Rolling Multi-Horizon Latent World-Action Models f",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.29342"
+    },
+    {
+      "id": "n_a0a0dcf62310",
+      "date": "2026-12-22",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] CyberPlayground: A Controllable Benchmark for Repository-Lev",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.18102"
+    },
+    {
+      "id": "n_5567d7971f91",
+      "date": "2026-12-22",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Self-Managing Agent Teams Achieve Collective Intelligence",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.34628"
+    },
     {
       "id": "n_fba8d17f3a6d",
       "date": "2026-12-21",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.09708"
-    },
-    {
-      "id": "n_2ad5f1a06cae",
-      "date": "2026-12-09",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ECOS: Exploration-Calibrated On-Policy Self-Distillation",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.09310"
-    },
-    {
-      "id": "n_8eb4ed54398b",
-      "date": "2026-12-08",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Seoul Drive Model: Turning Real-World Streets into Programma",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.11222"
-    },
-    {
-      "id": "n_fb0c626a2cd1",
-      "date": "2026-12-08",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Levels of Embodied Intelligence: A Vision and Roadmap toward",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.05701"
     }
   ],
   "ticker": [
+    "[论文] SwiftWAM: Rolling Multi-Horizo...",
+    "[论文] CyberPlayground: A Controllabl...",
+    "[论文] Self-Managing Agent Teams Achi...",
     "[论文] PrimePCB: Can Autonomous Agent...",
     "[论文] Recursive Task Evolution: Lear...",
     "[论文] Delta3R: Delta Memory for Stre...",
     "[论文] ESPA: An Efficient and Secure ...",
     "[论文] ARC-AGI-3D: Benchmarking Task ...",
     "[论文] AASIST4: A Large-Scale Study o...",
-    "[论文] PEAR-Go: Learning to Use Robot...",
-    "[论文] COOK-E: Beyond Solo Tasks, Tow...",
-    "[论文] WorldAtlas: A Unified Large-Sc...",
-    "[论文] Pull-Push Vector Quantization:..."
+    "[论文] PEAR-Go: Learning to Use Robot..."
   ],
   "learning": {
     "phases": [
