@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_943bb4d3d6b1",
+      "date": "2026-12-23",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Do as SIMON Says: Agentic Self-Improving Motion Synthesis fo",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35514"
+    },
+    {
+      "id": "n_d5269e0c6561",
+      "date": "2026-12-23",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] MiniSkydive: Exploring Open-Source Full-Duplex Agents for Re",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.35593"
+    },
+    {
+      "id": "n_bb99b42717b4",
+      "date": "2026-12-23",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.36899"
+    },
     {
       "id": "n_20c566bc6ca5",
       "date": "2026-12-22",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.22951"
-    },
-    {
-      "id": "n_22e14c0bb127",
-      "date": "2026-12-16",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] 360°-JEPA: Latent Prediction Is All You Need",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.22573"
-    },
-    {
-      "id": "n_89455cab97ac",
-      "date": "2026-12-09",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Armil: Verifiable Recursive Self-Improvement of AI Infrastru",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.11567"
-    },
-    {
-      "id": "n_1bad4a1ff705",
-      "date": "2026-12-09",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.09708"
     }
   ],
   "ticker": [
+    "[论文] Do as SIMON Says: Agentic Self...",
+    "[论文] MiniSkydive: Exploring Open-So...",
+    "[论文] WorkX: A Privacy-first and Cos...",
     "[论文] SwiftWAM: Rolling Multi-Horizo...",
     "[论文] CyberPlayground: A Controllabl...",
     "[论文] Self-Managing Agent Teams Achi...",
     "[论文] PrimePCB: Can Autonomous Agent...",
     "[论文] Recursive Task Evolution: Lear...",
     "[论文] Delta3R: Delta Memory for Stre...",
-    "[论文] ESPA: An Efficient and Secure ...",
-    "[论文] ARC-AGI-3D: Benchmarking Task ...",
-    "[论文] AASIST4: A Large-Scale Study o...",
-    "[论文] PEAR-Go: Learning to Use Robot..."
+    "[论文] ESPA: An Efficient and Secure ..."
   ],
   "learning": {
     "phases": [
