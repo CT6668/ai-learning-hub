@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_a455824d1403",
+      "date": "2026-12-24",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Touch-AoE: Joint Tactile and Geometric Modeling of Egocentri",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37032"
+    },
+    {
+      "id": "n_700423598588",
+      "date": "2026-12-24",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Agent-Venus: Advancing the Capability-Safety Frontier in Eff",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39625"
+    },
+    {
+      "id": "n_ffcdd2c71d9e",
+      "date": "2026-12-24",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Learning What to Remember: Dedicated Memory Writers for Long",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37536"
+    },
     {
       "id": "n_943bb4d3d6b1",
       "date": "2026-12-23",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.25958"
-    },
-    {
-      "id": "n_0663d4e388dd",
-      "date": "2026-12-17",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] What Matters Right Now? Unpacking Attention Misalignment in ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.11568"
-    },
-    {
-      "id": "n_96eda2eafb93",
-      "date": "2026-12-16",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Du",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.11004"
-    },
-    {
-      "id": "n_c10c0225aa0a",
-      "date": "2026-12-16",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Just-in-Time Worlds: An Agentic World Model That Grows Where",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.22951"
     }
   ],
   "ticker": [
+    "[论文] Touch-AoE: Joint Tactile and G...",
+    "[论文] Agent-Venus: Advancing the Cap...",
+    "[论文] Learning What to Remember: Ded...",
     "[论文] Do as SIMON Says: Agentic Self...",
     "[论文] MiniSkydive: Exploring Open-So...",
     "[论文] WorkX: A Privacy-first and Cos...",
     "[论文] SwiftWAM: Rolling Multi-Horizo...",
     "[论文] CyberPlayground: A Controllabl...",
     "[论文] Self-Managing Agent Teams Achi...",
-    "[论文] PrimePCB: Can Autonomous Agent...",
-    "[论文] Recursive Task Evolution: Lear...",
-    "[论文] Delta3R: Delta Memory for Stre...",
-    "[论文] ESPA: An Efficient and Secure ..."
+    "[论文] PrimePCB: Can Autonomous Agent..."
   ],
   "learning": {
     "phases": [
