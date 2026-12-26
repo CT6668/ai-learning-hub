@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_89f888c009ac",
+      "date": "2026-12-26",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Organizational AGI: From Autonomous Agents to Self-Evolving ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.31967"
+    },
+    {
+      "id": "n_4f6ede43395e",
+      "date": "2026-12-26",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+      "id": "n_4e8bff512324",
+      "date": "2026-12-26",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] 3DGameAgentBench: Evaluating Coding Agents under Changing Ga",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41291"
+    },
     {
       "id": "n_92bac2f70a25",
       "date": "2026-12-25",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.28817"
-    },
-    {
-      "id": "n_37d1c012f3f8",
-      "date": "2026-12-19",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] AASIST4: A Large-Scale Study of Speech Deepfake Detection ac",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.23279"
-    },
-    {
-      "id": "n_0fb45b6cb077",
-      "date": "2026-12-18",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] PEAR-Go: Learning to Use Robots Efficiently",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.29072"
-    },
-    {
-      "id": "n_908efd5c0330",
-      "date": "2026-12-18",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.27404"
     }
   ],
   "ticker": [
+    "[论文] Organizational AGI: From Auton...",
+    "[论文] RSIBench: Can AI Agents Improv...",
+    "[论文] 3DGameAgentBench: Evaluating C...",
     "[论文] WorldVerse: Any Views To Compo...",
     "[论文] Multivac-RSI: Enabling General...",
     "[论文] ReSink: Why Retaining Recurren...",
     "[论文] Touch-AoE: Joint Tactile and G...",
     "[论文] Agent-Venus: Advancing the Cap...",
     "[论文] Learning What to Remember: Ded...",
-    "[论文] Do as SIMON Says: Agentic Self...",
-    "[论文] MiniSkydive: Exploring Open-So...",
-    "[论文] WorkX: A Privacy-first and Cos...",
-    "[论文] SwiftWAM: Rolling Multi-Horizo..."
+    "[论文] Do as SIMON Says: Agentic Self..."
   ],
   "learning": {
     "phases": [
