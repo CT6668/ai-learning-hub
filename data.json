@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_47fa8d8a0e41",
+      "date": "2026-12-28",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Speak, Plan, Switch: A Benchmark and Interactive Agent Harne",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.37610"
+    },
+    {
+      "id": "n_b1f5e94936f9",
+      "date": "2026-12-28",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Angle-Scheduled Muon: Replacing Implicit Step Decay with an ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.34357"
+    },
+    {
+      "id": "n_df4d6ede1260",
+      "date": "2026-12-28",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] One Native MLLM to Unify Streaming Spatial Reasoning and Rec",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41456"
+    },
     {
       "id": "n_89f888c009ac",
       "date": "2026-12-26",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.10994"
-    },
-    {
-      "id": "n_5185758aba7b",
-      "date": "2026-12-21",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Delta3R: Delta Memory for Streaming 3D Reconstruction",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.31363"
-    },
-    {
-      "id": "n_3290b30ddd3f",
-      "date": "2026-12-19",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ESPA: An Efficient and Secure Personal Assistant Powered by ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.29160"
-    },
-    {
-      "id": "n_862c8147c19b",
-      "date": "2026-12-19",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals ",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.28817"
     }
   ],
   "ticker": [
+    "[论文] Speak, Plan, Switch: A Benchma...",
+    "[论文] Angle-Scheduled Muon: Replacin...",
+    "[论文] One Native MLLM to Unify Strea...",
     "[论文] Organizational AGI: From Auton...",
     "[论文] RSIBench: Can AI Agents Improv...",
     "[论文] 3DGameAgentBench: Evaluating C...",
     "[论文] WorldVerse: Any Views To Compo...",
     "[论文] Multivac-RSI: Enabling General...",
     "[论文] ReSink: Why Retaining Recurren...",
-    "[论文] Touch-AoE: Joint Tactile and G...",
-    "[论文] Agent-Venus: Advancing the Cap...",
-    "[论文] Learning What to Remember: Ded...",
-    "[论文] Do as SIMON Says: Agentic Self..."
+    "[论文] Touch-AoE: Joint Tactile and G..."
   ],
   "learning": {
     "phases": [
