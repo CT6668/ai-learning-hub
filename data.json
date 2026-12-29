@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_27281a85513a",
+      "date": "2026-12-29",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.41976"
+    },
+    {
+      "id": "n_c49a3770bc30",
+      "date": "2026-12-29",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] TerraWeld: Persistent 3D Worlds from Imperfect Generated Vie",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.42213"
+    },
+    {
+      "id": "n_26b18c44ed99",
+      "date": "2026-12-29",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-T",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44721"
+    },
     {
       "id": "n_47fa8d8a0e41",
       "date": "2026-12-28",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.18102"
-    },
-    {
-      "id": "n_5567d7971f91",
-      "date": "2026-12-22",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Self-Managing Agent Teams Achieve Collective Intelligence",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.34628"
-    },
-    {
-      "id": "n_fba8d17f3a6d",
-      "date": "2026-12-21",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] PrimePCB: Can Autonomous Agents Achieve Physical Design Clos",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.31262"
-    },
-    {
-      "id": "n_857399ba2de8",
-      "date": "2026-12-21",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Recursive Task Evolution: Learner-Guided Task Construction f",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.10994"
     }
   ],
   "ticker": [
+    "[论文] Real-Time Computer Use Agents ...",
+    "[论文] TerraWeld: Persistent 3D World...",
+    "[论文] LLaDA3.0-Live: Listening, Spea...",
     "[论文] Speak, Plan, Switch: A Benchma...",
     "[论文] Angle-Scheduled Muon: Replacin...",
     "[论文] One Native MLLM to Unify Strea...",
     "[论文] Organizational AGI: From Auton...",
     "[论文] RSIBench: Can AI Agents Improv...",
     "[论文] 3DGameAgentBench: Evaluating C...",
-    "[论文] WorldVerse: Any Views To Compo...",
-    "[论文] Multivac-RSI: Enabling General...",
-    "[论文] ReSink: Why Retaining Recurren...",
-    "[论文] Touch-AoE: Joint Tactile and G..."
+    "[论文] WorldVerse: Any Views To Compo..."
   ],
   "learning": {
     "phases": [
