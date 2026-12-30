@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_23ba3197d7dc",
+      "date": "2026-12-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Sel",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.43788"
+    },
+    {
+      "id": "n_d37c6fab242c",
+      "date": "2026-12-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.45409"
+    },
+    {
+      "id": "n_c88ba8f67dd0",
+      "date": "2026-12-30",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] When Agents Can Rewrite Model Weights",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44245"
+    },
     {
       "id": "n_27281a85513a",
       "date": "2026-12-29",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.35593"
-    },
-    {
-      "id": "n_bb99b42717b4",
-      "date": "2026-12-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.36899"
-    },
-    {
-      "id": "n_20c566bc6ca5",
-      "date": "2026-12-22",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] SwiftWAM: Rolling Multi-Horizon Latent World-Action Models f",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.29342"
-    },
-    {
-      "id": "n_a0a0dcf62310",
-      "date": "2026-12-22",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] CyberPlayground: A Controllable Benchmark for Repository-Lev",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.18102"
     }
   ],
   "ticker": [
+    "[论文] Ruler-SI: Noise-Calibrated Ada...",
+    "[论文] YiMu: Direct Your Avatar in Re...",
+    "[论文] When Agents Can Rewrite Model ...",
     "[论文] Real-Time Computer Use Agents ...",
     "[论文] TerraWeld: Persistent 3D World...",
     "[论文] LLaDA3.0-Live: Listening, Spea...",
     "[论文] Speak, Plan, Switch: A Benchma...",
     "[论文] Angle-Scheduled Muon: Replacin...",
     "[论文] One Native MLLM to Unify Strea...",
-    "[论文] Organizational AGI: From Auton...",
-    "[论文] RSIBench: Can AI Agents Improv...",
-    "[论文] 3DGameAgentBench: Evaluating C...",
-    "[论文] WorldVerse: Any Views To Compo..."
+    "[论文] Organizational AGI: From Auton..."
   ],
   "learning": {
     "phases": [
