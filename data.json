@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_3a2c1251c3d9",
+      "date": "2026-12-31",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Learning the dynamics of clinical trajectories during hospit",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47620"
+    },
+    {
+      "id": "n_1513a44fe7a5",
+      "date": "2026-12-31",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Omni Agents' Last Exam",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48994"
+    },
+    {
+      "id": "n_7b9f15eb5e69",
+      "date": "2026-12-31",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] WoRV-0: Native Robot Control with Memory and Reasoning from ",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47164"
+    },
     {
       "id": "n_23ba3197d7dc",
       "date": "2026-12-30",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.39625"
-    },
-    {
-      "id": "n_ffcdd2c71d9e",
-      "date": "2026-12-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Learning What to Remember: Dedicated Memory Writers for Long",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.37536"
-    },
-    {
-      "id": "n_943bb4d3d6b1",
-      "date": "2026-12-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Do as SIMON Says: Agentic Self-Improving Motion Synthesis fo",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.35514"
-    },
-    {
-      "id": "n_d5269e0c6561",
-      "date": "2026-12-23",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] MiniSkydive: Exploring Open-Source Full-Duplex Agents for Re",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.35593"
     }
   ],
   "ticker": [
+    "[论文] Learning the dynamics of clini...",
+    "[论文] Omni Agents' Last Exam",
+    "[论文] WoRV-0: Native Robot Control w...",
     "[论文] Ruler-SI: Noise-Calibrated Ada...",
     "[论文] YiMu: Direct Your Avatar in Re...",
     "[论文] When Agents Can Rewrite Model ...",
     "[论文] Real-Time Computer Use Agents ...",
     "[论文] TerraWeld: Persistent 3D World...",
     "[论文] LLaDA3.0-Live: Listening, Spea...",
-    "[论文] Speak, Plan, Switch: A Benchma...",
-    "[论文] Angle-Scheduled Muon: Replacin...",
-    "[论文] One Native MLLM to Unify Strea...",
-    "[论文] Organizational AGI: From Auton..."
+    "[论文] Speak, Plan, Switch: A Benchma..."
   ],
   "learning": {
     "phases": [
