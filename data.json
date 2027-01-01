@@ -1,9 +1,39 @@
 {
   "meta": {
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_d741a98f248d",
+      "date": "2027-01-01",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.47935"
+    },
+    {
+      "id": "n_00c862610b0f",
+      "date": "2027-01-01",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] webProgramBench: Can Coding Agents Reconstruct Live Applicat",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.44359"
+    },
+    {
+      "id": "n_fde94251bcf2",
+      "date": "2027-01-01",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] DreamOne: Video-Only Dreaming Enables Self-Improving Unified",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.51192"
+    },
     {
       "id": "n_3a2c1251c3d9",
       "date": "2026-12-31",
@@ -173,49 +203,19 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.39353"
-    },
-    {
-      "id": "n_257cb4783b37",
-      "date": "2026-12-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] ReSink: Why Retaining Recurrent State Breaks Attention Sinks",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.32186"
-    },
-    {
-      "id": "n_a455824d1403",
-      "date": "2026-12-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Touch-AoE: Joint Tactile and Geometric Modeling of Egocentri",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.37032"
-    },
-    {
-      "id": "n_700423598588",
-      "date": "2026-12-24",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Agent-Venus: Advancing the Capability-Safety Frontier in Eff",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.39625"
     }
   ],
   "ticker": [
+    "[论文] Reflex-RUA: Fast and Cost-Effe...",
+    "[论文] webProgramBench: Can Coding Ag...",
+    "[论文] DreamOne: Video-Only Dreaming ...",
     "[论文] Learning the dynamics of clini...",
     "[论文] Omni Agents' Last Exam",
     "[论文] WoRV-0: Native Robot Control w...",
     "[论文] Ruler-SI: Noise-Calibrated Ada...",
     "[论文] YiMu: Direct Your Avatar in Re...",
     "[论文] When Agents Can Rewrite Model ...",
-    "[论文] Real-Time Computer Use Agents ...",
-    "[论文] TerraWeld: Persistent 3D World...",
-    "[论文] LLaDA3.0-Live: Listening, Spea...",
-    "[论文] Speak, Plan, Switch: A Benchma..."
+    "[论文] Real-Time Computer Use Agents ..."
   ],
   "learning": {
     "phases": [
