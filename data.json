@@ -1,9 +1,29 @@
 {
   "meta": {
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "version": "1.0"
   },
   "news": [
+    {
+      "id": "n_67e557a67bbf",
+      "date": "2027-01-02",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable S",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.48539"
+    },
+    {
+      "id": "n_36a0ef99cf03",
+      "date": "2027-01-02",
+      "tag": "research",
+      "tag_label": "🔬 论文",
+      "title": "[论文] MetaEnv: Learning to Build an Agent-Native World",
+      "summary": "最新 AI 研究论文",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/papers/2612.39189"
+    },
     {
       "id": "n_d741a98f248d",
       "date": "2027-01-01",
@@ -183,29 +203,11 @@
       "summary": "最新 AI 研究论文",
       "source": "Hugging Face",
       "url": "https://huggingface.co/papers/2612.41291"
-    },
-    {
-      "id": "n_92bac2f70a25",
-      "date": "2026-12-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] WorldVerse: Any Views To Compose, One World To Traverse",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.39578"
-    },
-    {
-      "id": "n_0db0cc0171ad",
-      "date": "2026-12-25",
-      "tag": "research",
-      "tag_label": "🔬 论文",
-      "title": "[论文] Multivac-RSI: Enabling General Recursive Self-Improvement wi",
-      "summary": "最新 AI 研究论文",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/papers/2612.39353"
     }
   ],
   "ticker": [
+    "[论文] ReconViaGen-Agent: Enhancing O...",
+    "[论文] MetaEnv: Learning to Build an ...",
     "[论文] Reflex-RUA: Fast and Cost-Effe...",
     "[论文] webProgramBench: Can Coding Ag...",
     "[论文] DreamOne: Video-Only Dreaming ...",
@@ -213,9 +215,7 @@
     "[论文] Omni Agents' Last Exam",
     "[论文] WoRV-0: Native Robot Control w...",
     "[论文] Ruler-SI: Noise-Calibrated Ada...",
-    "[论文] YiMu: Direct Your Avatar in Re...",
-    "[论文] When Agents Can Rewrite Model ...",
-    "[论文] Real-Time Computer Use Agents ..."
+    "[论文] YiMu: Direct Your Avatar in Re..."
   ],
   "learning": {
     "phases": [
